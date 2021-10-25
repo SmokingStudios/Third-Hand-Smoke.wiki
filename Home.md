@@ -6,9 +6,5 @@ Install a Server
 
 Pre Generate your World
 
-Mods List
-
-Discord
-
-Patreon
+[Mod List](https://www.curseforge.com/minecraft/modpacks/third-hand-smoke/relations/dependencies)
 
