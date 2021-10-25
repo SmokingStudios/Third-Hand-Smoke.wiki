@@ -17,7 +17,7 @@ World Type: Default
 
 Allocated RAM: 4GB
 
-[Shader: Complementary Shaders with Compatibility Mode ON](https://www.curseforge.com/minecraft/customization/complementary-shaders)
+Shader: [Complementary Shaders] with Compatibility Mode ON(https://www.curseforge.com/minecraft/customization/complementary-shaders)
 
 [Java: 16](https://adoptopenjdk.net/?variant=openjdk16&jvmVariant=hotspot)
 
